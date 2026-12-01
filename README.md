@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/SarvathBanu/leetcode-problem/tree/master/1672-richest-customer-wealth) |
 | [1726-tuple-with-same-product](https://github.com/SarvathBanu/leetcode-problem/tree/master/1726-tuple-with-same-product) |
 | [1748-sum-of-unique-elements](https://github.com/SarvathBanu/leetcode-problem/tree/master/1748-sum-of-unique-elements) |
+| [1901-find-a-peak-element-ii](https://github.com/SarvathBanu/leetcode-problem/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/SarvathBanu/leetcode-problem/tree/master/1929-concatenation-of-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SarvathBanu/leetcode-problem/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Dynamic Programming
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/SarvathBanu/leetcode-problem/tree/master/0268-missing-number) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/SarvathBanu/leetcode-problem/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SarvathBanu/leetcode-problem/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1901-find-a-peak-element-ii](https://github.com/SarvathBanu/leetcode-problem/tree/master/1901-find-a-peak-element-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/SarvathBanu/leetcode-problem/tree/master/1260-shift-2d-grid) |
 | [1572-matrix-diagonal-sum](https://github.com/SarvathBanu/leetcode-problem/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/SarvathBanu/leetcode-problem/tree/master/1672-richest-customer-wealth) |
+| [1901-find-a-peak-element-ii](https://github.com/SarvathBanu/leetcode-problem/tree/master/1901-find-a-peak-element-ii) |
 ## Linked List
 |  |
 | ------- |
