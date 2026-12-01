@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/SarvathBanu/leetcode-problem/tree/master/0384-shuffle-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SarvathBanu/leetcode-problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0739-daily-temperatures](https://github.com/SarvathBanu/leetcode-problem/tree/master/0739-daily-temperatures) |
+| [0781-rabbits-in-forest](https://github.com/SarvathBanu/leetcode-problem/tree/master/0781-rabbits-in-forest) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/SarvathBanu/leetcode-problem/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0867-transpose-matrix](https://github.com/SarvathBanu/leetcode-problem/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/SarvathBanu/leetcode-problem/tree/master/0905-sort-array-by-parity) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/SarvathBanu/leetcode-problem/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/SarvathBanu/leetcode-problem/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/SarvathBanu/leetcode-problem/tree/master/0179-largest-number) |
+| [0781-rabbits-in-forest](https://github.com/SarvathBanu/leetcode-problem/tree/master/0781-rabbits-in-forest) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/SarvathBanu/leetcode-problem/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Hash Table
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/SarvathBanu/leetcode-problem/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/SarvathBanu/leetcode-problem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SarvathBanu/leetcode-problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0781-rabbits-in-forest](https://github.com/SarvathBanu/leetcode-problem/tree/master/0781-rabbits-in-forest) |
 | [1122-relative-sort-array](https://github.com/SarvathBanu/leetcode-problem/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/SarvathBanu/leetcode-problem/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1726-tuple-with-same-product](https://github.com/SarvathBanu/leetcode-problem/tree/master/1726-tuple-with-same-product) |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/SarvathBanu/leetcode-problem/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/SarvathBanu/leetcode-problem/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/SarvathBanu/leetcode-problem/tree/master/0509-fibonacci-number) |
+| [0781-rabbits-in-forest](https://github.com/SarvathBanu/leetcode-problem/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/SarvathBanu/leetcode-problem/tree/master/1137-n-th-tribonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SarvathBanu/leetcode-problem/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1447-simplified-fractions](https://github.com/SarvathBanu/leetcode-problem/tree/master/1447-simplified-fractions) |
