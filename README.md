@@ -408,4 +408,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/SarvathBanu/leetcode-problem/tree/master/0543-diameter-of-binary-tree) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/SarvathBanu/leetcode-problem/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
